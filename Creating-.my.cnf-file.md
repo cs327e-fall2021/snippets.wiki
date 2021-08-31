@@ -1,7 +1,7 @@
 ## Using VIM editor
 
 1. Create the configuration file `vi ~/.my.cnf`
-2. Enter insert mode by pressing the key I and input the following content:
+2. Enter insert mode by pressing the key I and input the following content:<br>
 `[mysql]`<br>
 `user=root`<br>
 `password=mypassword`<br>
