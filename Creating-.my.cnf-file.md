@@ -9,5 +9,6 @@
 3. Save the file by pressing colon(:) key and typing `wq` (write and quite) to save the file
 4. From terminal, run `chmod 600 ~/.my.cnf` to secure your file.
 
+[Tutorial for using Vim](https://youtu.be/r6euRUb18ks)
 
-
+[Linux Commands Reference](https://www.loggly.com/wp-content/uploads/2015/05/Linux-Cheat-Sheet-Sponsored-By-Loggly.pdf)
