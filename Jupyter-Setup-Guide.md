@@ -7,7 +7,7 @@ Follow this guide to set up your Jupyter notebook environment for this class.
 1. On the new notebook screen, give your notebook instance a name (e.g. notebook). 
 1. For region, choose us-central1 (Iowa). 
 1. For zone, accept the default. 
-1. Click the **Customize link** to customize your instance. 
+1. Click the **Advanced Options** link to customize your instance. 
 1. Choose **n1-standard-8** as the machine type. 
 1. Expand boot disk and increase the **boot disk size to 150G** (from 100G). 
 1. Don't make any other changes. 
