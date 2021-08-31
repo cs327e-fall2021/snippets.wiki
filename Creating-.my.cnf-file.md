@@ -9,3 +9,5 @@
 3. Save the file by pressing colon(:) key and typing `wq` (write and quite) to save the file
 4. From terminal, run `chmod 600 ~/.my.cnf` to secure your file.
 
+
+
