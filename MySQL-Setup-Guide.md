@@ -9,7 +9,8 @@ Follow this guide to set up your MySQL and Jupyter environments for this class.
 1. From the create an instance screen, click on **Choose MySQL**. 
 1. Name your MySQL instance. For example, mysql. 
 1. Set a root password. Make sure you remember it!
-1. For region, choose us-central1 (Iowa) and Zone, Any. 
+1. For region, choose us-central1 (Iowa) 
+1. For Zone Availability, click Single. 
 1. For database version, accept the default, MySQL 5.7. 
 1. Click on Configuration options. 
 1. Expand the Connectivity option and **uncheck Public IP** and **check Private IP**. 
