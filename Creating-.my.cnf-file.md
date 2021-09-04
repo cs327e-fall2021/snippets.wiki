@@ -8,7 +8,7 @@
 `user=root`<br>
 `password=mypassword`<br>
 `host=myprivateIPaddress`<br>
-3. Save the file by pressing colon(:) key, typing `wq` (write and quite) and pressing enter.
+3. Save the file by pressing Esc, typing colon(:)and entering `wq` and pressing enter.
 4. From terminal, run `chmod 600 ~/.my.cnf` to secure your file.
 
 [Tutorial for using Vim](https://youtu.be/r6euRUb18ks)
