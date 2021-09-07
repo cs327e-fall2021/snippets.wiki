@@ -14,7 +14,7 @@ Follow this guide to set up your Postgres environment for this class.
 1. Click the Create button to create your Postgres instance. 
 1. While your instance is coming up, go to AI Platform Notebooks and start your Jupyter notebook instance. 
 1. Open a terminal window and run `sudo apt-get install postgresql-client` to install the Postgres client libraries. 
-1. Create a `.bash_profile` file on Jupyter Notebook (similar to creating the cnf file) with the following lines:
+1. Create a `.bash_profile` file on Jupyter Notebook ([similar to creating the cnf file]((https://github.com/cs327e-fall2021/snippets/wiki/Creating-.my.cnf-file))) with the following lines:
 
 `export PGDATABASE=postgres`<br>
 `export PGHOST={private IP}`<br>
