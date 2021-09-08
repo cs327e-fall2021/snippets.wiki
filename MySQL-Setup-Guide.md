@@ -15,7 +15,7 @@ Follow this guide to set up your MySQL and Jupyter environments for this class.
 1. For machine type, accept the default, high-memory 4 vCPU, 26 GB. 
 1. For storage, accept the default, 100G SSD. 
 1. For connections, **uncheck Public IP** and **check Private IP** and choose the default network. This will bring up a window asking you to set up a private services access connection. Click on the SET UP CONNECTION button. This will bring up a side-window. Click on Enable API to enable the Service Networking API and choose Use an automatically allocated IP range. Click Create Connection. Wait patiently until the connection gets created.  
-1. Expand backups and uncheck Enable point-in-time recovery. 
+1. Expand backups and <strong>uncheck/disable</strong> point-in-time recovery. 
 1. Don't make any other changes. 
 1. Click the Create instance button to create your MySQL instance. 
 1. While your MySQL instance is being created, go to the [Jupyter Setup Guide](https://github.com/cs327e-fall2021/snippets/wiki/Jupyter-Setup-Guide) to set up your Jupyter notebook environment. 
