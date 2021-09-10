@@ -15,11 +15,11 @@ Follow this guide to set up your Spanner environment for this class.
 1. Leave the DDL field blank and keep the encryption default options. 
 1. Click the Create button. 
 
-Part 2: IAM permissions:
+**Part 2: IAM permissions:**
 1. Go to IAM and find your Compute Engine default service account. 
 1. Add the role 'Cloud Spanner Database Admin' to your Compute Engine default service account (e.g. 883197316316-compute@developer.gserviceaccount.com). 
 
-**Part 2: Connecting to Spanner:**
+**Part 3: Connecting to Spanner:**
 1. Go to your Jupyter notebook instance and open a terminal window. 
 1. `pip install spanner-cli`
 1. `spanner-cli -p cs327e-fa2021 -i spanner -d span`, replacing 'cs327e-fa2021' with your own GCP project. 
