@@ -42,8 +42,7 @@ Expected output:<br>
 1. `cd spanner-cli-0.9.9`
 1. `go build`<br>
 Note: This command may take a few minutes to run.<br> 
-5. `cd spanner-cli-0.9.9` 
-6. `./spanner-cli -p cs327e-fa2021 -i span -d span`, replacing `cs327e-fa2021` with your own GCP project. <br>
+5. `./spanner-cli -p cs327e-fa2021 -i span -d span`, replacing `cs327e-fa2021` with your own GCP project. <br>
 Expected output:<br>
 `Connected.`<br> 
 `spanner>` <br>  
