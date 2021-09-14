@@ -47,4 +47,4 @@ Expected output:<br>
 `Connected.`<br> 
 `spanner>` <br>  
 
-You are done! Please note that a Spanner database instance cannot be stopped, so you'll need to leave your database running until you've completed the assignment. However make sure to continue stopping your JupyterLab instance once you're finished working!
+You are done! Please note that a Spanner database instance cannot be stopped, so you'll need to leave your database running until you've completed the assignment. However, make sure to continue stopping your JupyterLab instance once you're finished working!
