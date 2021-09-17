@@ -20,7 +20,7 @@ Follow this guide to set up your Spanner environment for this class.
 <br>
 
 **Part 3: Install Go:**
-1. Go to your Jupyter notebook instance and open a terminal window. 
+1. Go to your Jupyter notebook instance and open a terminal window. Run the following commands in the same <strong>order</strong>. 
 1. `wget https://golang.org/dl/go1.17.1.linux-amd64.tar.gz`
 1. `tar xvf go1.17.1.linux-amd64.tar.gz`
 1. `sudo chown -R root:root ./go`
