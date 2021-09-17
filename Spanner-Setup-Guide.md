@@ -27,7 +27,7 @@ Follow this guide to set up your Spanner environment for this class.
 1. `sudo mv go /usr/local`
 1. Add this line to your `.bash_profile`: 
 `export PATH=$PATH:/usr/local/go/bin`
-1.Run `source .bash_profile` from the terminal
+1. Run `source .bash_profile` from the terminal
 1. Test your go installation:
 `go version`
 
