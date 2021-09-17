@@ -29,7 +29,7 @@ Follow this guide to set up your Spanner environment for this class.
 `export PATH=$PATH:/usr/local/go/bin`
 1. source .bash_profile
 1. Test your go installation:
-`go help`
+`go version`
 
 Expected output:<br>
 `(base) jupyter@notebook:~$ go version`<br>
