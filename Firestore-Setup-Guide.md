@@ -8,4 +8,4 @@ Follow these instructions to set up your Firestore database for this class.
 4. Click the CREATE DATABASE button. Wait a few seconds. <br>
 5. Once your database has been created, you should see "Your database is ready to go. Just add data". 
 <br><br>
-That's it. You're all done. No need to stop the database or instance. 
+That's all you have to do! No need to stop the database or instance. 
