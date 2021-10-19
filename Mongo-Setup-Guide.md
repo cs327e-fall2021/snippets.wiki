@@ -17,12 +17,12 @@ Start using Mongo via the `mongo` shell:<br>
 9. `mongo`<br>
 
 Expected output:<br>
-`(base) jupyter@notebook:~$ mongo`
-`MongoDB shell version v5.0.3`
-`connecting to: mongodb://127.0.0.1:27017/?compressors=disabled&gssapiServiceName=mongodb`
-`Implicit session: session { "id" : UUID("a1e65f9b-26b0-4a98-8a06-837b7c210ec0") }`
-`MongoDB server version: 5.0.3`
-`...`
+`(base) jupyter@notebook:~$ mongo`<br>
+`MongoDB shell version v5.0.3`<br>
+`connecting to: mongodb://127.0.0.1:27017/?compressors=disabled&gssapiServiceName=mongodb`<br>
+`Implicit session: session { "id" : UUID("a1e65f9b-26b0-4a98-8a06-837b7c210ec0") }`<br>
+`MongoDB server version: 5.0.3`<br>
+`...`<br>
 
 **If you see any errors (instead of the output above), stop here and debug.** <br>
 
