@@ -66,7 +66,7 @@ Expected output:<br>
 
 If your connection failed, troubleshoot and resolve before continuing. <br>
 
-_After you set a new password, make sure you change the content following "-p" to your password in step 6 for future connections._
+_After you set a new password, make sure you change the content following "-p" to your password in step 8 for future connections._
 
 _The following section is **optional**. If you want to be able to visually explore your Neo4j database using a GUI, follow the next few steps. They will need to be run on your laptop or desktop computer. Note: these steps have been tested on OSX, but not Windows. Warning: If you are a Windows user, you may run into some issues._ 
 
