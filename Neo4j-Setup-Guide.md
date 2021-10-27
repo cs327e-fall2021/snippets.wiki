@@ -47,6 +47,7 @@ Expected output: <br>
 
 7. Set DB Password: <br>
 `neo4j-admin set-initial-password neo4j` <br>
+**NOTE: If the above command does not work, double check your .bash_profile to make sure it is updated per step 4. <br>
 
 8. Test Database Connection: <br>
 `cypher-shell -u neo4j -p neo4j` <br>
