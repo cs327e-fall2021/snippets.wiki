@@ -19,7 +19,7 @@ Expected output: <br>
 `gsutil cp gs://cs327e-open-access/neo4j-community-4.3.3-unix.tar .`<br>
 `tar -xvf neo4j-community-4.3.3-unix.tar`<br>
 
-4. Add neo4j to your PATH by adding this line to your .bash_profile: <br>
+4. Add neo4j to your PATH by adding this line to your .bash_profile (not on your terminal): <br>
 
 `export PATH=$PATH:/home/jupyter/neo4j-community-4.3.3/bin`<br>
 
