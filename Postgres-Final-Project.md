@@ -5,7 +5,7 @@ Follow this guide to set up your Postgres environment for the Final Project of t
 1. Click on the CREATE INSTANCE button at the top of the page.
 1. In the name field, replace _instance-1_ with _postgres-final-project_. This will be the name of your instance. 
 1. For the region field, choose _us-central1_ and _us-central1-a_ for the zone. 
-1. For the machine type, choose _n1-standard-8_.
+1. Under series, select _N1_. For the machine type, choose _n1-standard-8_.
 1. In the boot disk section, change the boot disk type to _SSD persistent disk_ and _50GB_ for its size. 
 1. In the Identity and API access section, make sure the service account selected is _Compute Engine default service account_. 
 1. In the Access scopes field, choose _Allow full access to all Cloud APIs_. 
