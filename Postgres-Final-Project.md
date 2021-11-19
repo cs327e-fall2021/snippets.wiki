@@ -41,6 +41,7 @@ Expected output:<br>
 `postgres=#`<br>
 
 1. `\q`
+1. `exit`
 
 **Configure Postgres to accept remote connections:**
 1. `sudo vim /etc/postgresql/13/main/postgresql.conf` and add this line to the file:
