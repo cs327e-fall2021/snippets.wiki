@@ -54,7 +54,7 @@ Expected output:<br>
 1. Close your ssh window and go back to the GCP console.
 1. In the VM instances screen, copy the internal IP address of your VM instance. 
 1. Start up your Jupyter notebook instance and open a terminal window
-1. Open the .bash_profile file and edit the PGHOST entry by replacing the IP address with the IP address of your VM
+1. Open the .bash_profile file and edit the PGHOST entry by replacing the IP address with the IP address of your VM and update the password to the one you set in your ssh session.
 1. Run `source .bash_profile` in the terminal
 1. Run `psql` in the terminal to connect to your Postgres instance from your Jupyter notebook.
 
