@@ -44,9 +44,9 @@ Expected output:<br>
 1. `exit`
 
 **Configure Postgres to accept remote connections:**
-1. `sudo vim /etc/postgresql/13/main/postgresql.conf` and add this line to the file:
+1. `sudo vim /etc/postgresql/13/main/postgresql.conf` and under the `CONNECTIONS AND AUTHENTICATION` section add this line to the file:
 `listen_addresses = '*'`<br>
-1. `sudo vim /etc/postgresql/13/main/pg_hba.conf` and add this line to the file:
+1. `sudo vim /etc/postgresql/13/main/pg_hba.conf` and add this line to the file under section `IPv4 connections` (you can use tab to line up text):
 `host    all             all             0.0.0.0/0               md5`
 1. `sudo pg_ctlcluster 13 main restart`
 
