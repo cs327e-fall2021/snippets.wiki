@@ -34,7 +34,7 @@ Expected output:<br>
 **Create Postgres User:**
 1. `sudo su - postgres`
 1. `psql`
-1. `alter user postgres with password 'your_password'`; (replace your_password with an actual password)
+1. `alter user postgres with password 'your_password';` (replace your_password with an actual password)
 
 Expected output:<br>
 `ALTER ROLE`<br>
