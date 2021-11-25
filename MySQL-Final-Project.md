@@ -18,7 +18,8 @@ Follow this guide to set up your MySQL environment for the Final Project of this
 1. `sudo apt update`
 1. `sudo apt -y install wget`
 1. `wget https://repo.mysql.com//mysql-apt-config_0.8.18-1_all.deb`
-1. `sudo dpkg -i mysql-apt-config_0.8.18-1_all.deb` and choose ok to install MySQL 8.0
+1. `sudo dpkg -i mysql-apt-config_0.8.18-1_all.deb` and choose `debian buster` if prompted to add a repository to an unsupported system.
+1.  choose ok to accept the default MySQL components and product.
 1. `sudo apt update`
 1. `sudo apt -y install mysql-server` and enter a root password of your choice when prompted. 
 1.  When prompted, select ok to configure the mysql-community-server. 
