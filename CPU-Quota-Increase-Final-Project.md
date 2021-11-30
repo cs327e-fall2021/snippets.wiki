@@ -2,7 +2,7 @@ Follow this guide to request the necessary quota increases for your GCP Project.
 
 **CPU Quota Increase Request:<br>**
 1. Go to [https://console.cloud.google.com/iam-admin/quotas?_ga=2.161495420.1132892429.1637861119-1803523934.1637861119](https://console.cloud.google.com/iam-admin/quotas?_ga=2.161495420.1132892429.1637861119-1803523934.1637861119)
-1. From the list of quotas, select the Compute Engine API for the us-central1 region and click on the EDIT QUOTAS button at the top of the page. 
+1. From the list of quotas, select the Compute Engine API service (Quota column = CPUS) for the us-central1 region and click on the EDIT QUOTAS button at the top of the page. 
 1. In the new limit field, enter **38** and in the request description field, enter Test GVNIC as shown below.
 1. On the next page, click Next. 
 1. On the next page, enter your phone number and click Submit Request. 
