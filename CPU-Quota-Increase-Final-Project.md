@@ -1,5 +1,7 @@
 Follow this guide to request the necessary quota increases for your GCP Project. 
 
+***You will not be able to complete this if you are using a free trial billing account, so please contact the instructors to request a coupon code if needed.***
+
 **CPU Quota Increase Request:<br>**
 1. Go to [https://console.cloud.google.com/iam-admin/quotas?_ga=2.161495420.1132892429.1637861119-1803523934.1637861119](https://console.cloud.google.com/iam-admin/quotas?_ga=2.161495420.1132892429.1637861119-1803523934.1637861119)
 1. From the list of quotas, select the Compute Engine API service (Quota column = CPUs) for the us-central1 region and click on the EDIT QUOTAS button at the top of the page. 
