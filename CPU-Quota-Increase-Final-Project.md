@@ -1,6 +1,6 @@
 Follow this guide to request the necessary quota increases for your GCP Project. 
 
-***You will not be able to complete this if you are using a free trial billing account, so please contact the instructors to request a coupon code if needed.***
+***You will not be able to complete this if you are using a free trial billing account, so please follow the guide to request a coupon code under snippets > wiki.***
 
 **CPU Quota Increase Request:<br>**
 1. Go to [https://console.cloud.google.com/iam-admin/quotas?_ga=2.161495420.1132892429.1637861119-1803523934.1637861119](https://console.cloud.google.com/iam-admin/quotas?_ga=2.161495420.1132892429.1637861119-1803523934.1637861119)
